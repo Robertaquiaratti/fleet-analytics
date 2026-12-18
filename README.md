@@ -42,7 +42,7 @@ Os dados utilizados no projeto apresentam os seguintes resultados:
 
 Atualmente, o projeto conta com uma demonstração interativa desenvolvida no Claude, permitindo explorar os indicadores operacionais e visualizar os principais resultados da análise.
 
-[**Acessar Dashboard Interativo – Fleet Analytics**](https://claude.ai/artifact/PkHGVM6vm7DQNghHvmig9X)
+[**Acessar Dashboard Interativo – Fleet Analytics**](file:///C:/Users/Rober/Downloads/fleet_analytics_dashboard.html)
 
 ### Power BI
 
